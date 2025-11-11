@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/confirm",
+      "destination": "/"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}
